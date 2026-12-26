@@ -6,6 +6,8 @@ Mi trabajo como docente me llevó a desarrollar herramientas para la gestión un
 
 Concluí la Licenciatura en Informática Administrativa y busco oportunidades en desarrollo backend y consultoría tecnológica. Me interesa traducir las reglas de un proceso en código y probar qué ocurre cuando dos personas trabajan sobre el mismo registro.
 
+[Conecta conmigo en LinkedIn](https://www.linkedin.com/in/gael-olvera-906a01280)
+
 ## Proyectos destacados
 
 ### [Campus Core](https://github.com/ASAPOMG/campus-core) · Evaluación docente
